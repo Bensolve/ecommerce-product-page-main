@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title> E-commerce product page / sneakers limited edition</title>
+  <link rel="stylesheet" href="./style.css">
+
+
+</head>
+<body>
+
+     <header>
+        <div class="logo">
+            <img src="./images/logo.svg" alt="Logo">
+        </div>
+        
+        <nav>
+            <a href="#">Collections</a>
+            <a href="#">Men</a>
+            <a href="#">Women</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+        
+        <div class="right-icons">
+            <img  class="cart" src="./images/icon-cart.svg">
+            <img src="./images/image-avatar.png" alt="User" class="avatar">
+        </div>
+    </header>
+
+    <main>
+      <!-- LEFT: Image + thumbnails -->
+        <div class="product-left">
+            <div class="main-image">
+                <!-- Replace this src with your main sneaker photo (the big one from desktop-design.jpg) -->
+                <img src="./images/image-product-1.jpg" alt="Fall Limited Edition Sneakers">
+            </div>
+            
+            <!-- Thumbnails (exactly 4 like in your design) -->
+            <div class="thumbnails">
+                <!-- Replace these srcs with your 4 thumbnail images -->
+                <div class="thumb"><img src="./images/image-product-1-thumbnail.jpg" alt="Sneaker view 1"></div>
+                <div class="thumb"><img src="./images/image-product-2.jpg" alt="Sneaker view 2"></div>
+                <div class="thumb"><img src="./images/image-product-3.jpg" alt="Sneaker view 3"></div>
+                <div class="thumb"><img src="./images/image-product-4.jpg" alt="Sneaker view 4"></div>
+            </div>
+        </div>
+
+
+         <div class="product-right">
+            <p class="brand">Sneaker Company</p>
+            <h1>Fall Limited Edition Sneakers</h1>
+            
+            <p class="description">
+                These low-profile sneakers are your perfect casual wear companion. 
+                Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.
+            </p>
+            
+            <div class="price-area">
+                <div>
+                    <span class="current-price">$125.00</span>
+                    <span class="discount-badge">50%</span>
+                </div>
+                <span class="original-price">$250.00</span>
+            </div>
+            
+            <!-- Quantity selector -->
+            <div class="quantity">
+                <div class="qty-btn">
+                   <img src="./images/icon-plus.svg" alt="">
+                </div>
+                <div class="qty-value">0</div>
+                <div class="qty-btn">
+                  <img src="./images/icon-minus.svg" alt="">
+                </div>
+            </div>
+            
+            <!-- Add to cart button -->
+            <button class="add-to-cart">
+                <img src="./images/icon-cart.svg" alt="">
+              Add to cart
+            </button>
+        </div>
+
+
+    </main>
+
+  
+
+  
+
+  
+
+</body>
+</html>

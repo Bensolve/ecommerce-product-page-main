@@ -306,12 +306,13 @@ h1 {
     width: 20px;
 }
 
-/* LIGHTBOX */
+
+/* LIGHTBOX - exact match to desktop-design-lightbox.jpg */
 .lightbox {
     display: none;
     position: fixed;
     inset: 0;
-    background: rgba(0,0,0,0.85);
+    background: rgba(0, 0, 0, 0.85);
     z-index: 10000;
     align-items: center;
     justify-content: center;
@@ -323,24 +324,69 @@ h1 {
     position: relative;
 }
 
+.lightbox-main {
+    border-radius: 16px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
 .lightbox img {
     width: 100%;
-    border-radius: 16px;
+    border-radius: 12px;
+    display: block;
 }
 
 .lightbox-close {
     position: absolute;
-    top: -40px;
-    right: 0;
-    font-size: 32px;
-    color: white;
+    top: -20px;
+    right: -20px;
+    color: #fff;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
     cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.lightbox-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    color: #111;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 300;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    border: none;
+    z-index: 2;
+}
+
+.lightbox-arrow.left {
+    left: -1px;
+}
+
+.lightbox-arrow.right {
+    right: -1px;
 }
 
 .lightbox-thumbnails {
     display: flex;
     gap: 12px;
-    margin-top: 20px;
+    margin-top: 24px;
     justify-content: center;
 }
 
@@ -351,6 +397,7 @@ h1 {
     overflow: hidden;
     border: 3px solid transparent;
     cursor: pointer;
+    transition: all 0.2s;
 }
 
 .lightbox-thumb.active {

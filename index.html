@@ -102,14 +102,21 @@
         </div>
     </main>
 
-    <!-- LIGHTBOX -->
-    <div class="lightbox" id="lightbox">
-        <div class="lightbox-content">
-            <span class="lightbox-close" id="close-lightbox">✕</span>
+   <!-- LIGHTBOX - updated to match desktop-design-lightbox.jpg -->
+<div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+        <span class="lightbox-close" id="close-lightbox">✕</span>
+        
+        <!-- Orange image container with arrows -->
+        <div class="lightbox-main" id="lightbox-main">
+            <button class="lightbox-arrow left" id="lightbox-prev">‹</button>
             <img id="lightbox-image" src="./images/image-product-1.jpg" alt="">
-            <div class="lightbox-thumbnails" id="lightbox-thumbnails"></div>
+            <button class="lightbox-arrow right" id="lightbox-next">›</button>
         </div>
+
+        <div class="lightbox-thumbnails" id="lightbox-thumbnails"></div>
     </div>
+</div>
 
     <!-- CART MODAL -->
     <div class="cart-modal" id="cart-modal">

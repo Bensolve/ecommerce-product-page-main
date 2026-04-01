@@ -2,18 +2,16 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title> E-commerce product page / sneakers limited edition</title>
+  <title>E-commerce product page / sneakers limited edition</title>
   <link rel="stylesheet" href="./style.css">
-
-
 </head>
 <body>
 
-     <header>
+    <header>
+    <!-- LEFT SIDE: Logo + Nav (closer together, exactly like desktop) -->
+    <div class="header-left">
         <div class="logo">
             <img src="./images/logo.svg" alt="Logo">
         </div>
@@ -25,31 +23,48 @@
             <a href="#">About</a>
             <a href="#">Contact</a>
         </nav>
-        
-        <div class="right-icons">
-            <img  class="cart" src="./images/icon-cart.svg">
-            <img src="./images/image-avatar.png" alt="User" class="avatar">
+    </div>
+
+    <!-- Hamburger (only visible on mobile) -->
+    <span class="hamburger" id="hamburger">☰</span>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-icons">
+        <img class="cart" id="cart-icon" src="./images/icon-cart.svg" alt="Cart">
+        <img src="./images/image-avatar.png" alt="User" class="avatar">
+    </div>
+</header>
+
+
+    <!-- MOBILE MENU (from your mobile-menu.jpg) -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <span id="close-menu">✕</span>
         </div>
-    </header>
+        <ul>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
 
     <main>
       <!-- LEFT: Image + thumbnails -->
         <div class="product-left">
-            <div class="main-image">
-                <!-- Replace this src with your main sneaker photo (the big one from desktop-design.jpg) -->
-                <img src="./images/image-product-1.jpg" alt="Fall Limited Edition Sneakers">
+            <div class="main-image" id="main-image-container">
+                <img id="main-image" src="./images/image-product-1.jpg" alt="Fall Limited Edition Sneakers">
             </div>
             
-            <!-- Thumbnails (exactly 4 like in your design) -->
-            <div class="thumbnails">
-                <!-- Replace these srcs with your 4 thumbnail images -->
-                <div class="thumb"><img src="./images/image-product-1-thumbnail.jpg" alt="Sneaker view 1"></div>
-                <div class="thumb"><img src="./images/image-product-2.jpg" alt="Sneaker view 2"></div>
-                <div class="thumb"><img src="./images/image-product-3.jpg" alt="Sneaker view 3"></div>
-                <div class="thumb"><img src="./images/image-product-4.jpg" alt="Sneaker view 4"></div>
+            <!-- Thumbnails -->
+            <div class="thumbnails" id="thumbnails">
+                <div class="thumb active" data-index="0"><img src="./images/image-product-1-thumbnail.jpg" alt="Sneaker view 1"></div>
+                <div class="thumb" data-index="1"><img src="./images/image-product-2.jpg" alt="Sneaker view 2"></div>
+                <div class="thumb" data-index="2"><img src="./images/image-product-3.jpg" alt="Sneaker view 3"></div>
+                <div class="thumb" data-index="3"><img src="./images/image-product-4.jpg" alt="Sneaker view 4"></div>
             </div>
         </div>
-
 
          <div class="product-right">
             <p class="brand">Sneaker Company</p>
@@ -70,30 +85,47 @@
             
             <!-- Quantity selector -->
             <div class="quantity">
-                <div class="qty-btn">
-                   <img src="./images/icon-plus.svg" alt="">
+                <div class="qty-btn" id="qty-minus">
+                   <img src="./images/icon-minus.svg" alt="minus">
                 </div>
-                <div class="qty-value">0</div>
-                <div class="qty-btn">
-                  <img src="./images/icon-minus.svg" alt="">
+                <div class="qty-value" id="qty-value">1</div>
+                <div class="qty-btn" id="qty-plus">
+                  <img src="./images/icon-plus.svg" alt="plus">
                 </div>
             </div>
             
             <!-- Add to cart button -->
-            <button class="add-to-cart">
+            <button class="add-to-cart" id="add-to-cart-btn">
                 <img src="./images/icon-cart.svg" alt="">
               Add to cart
             </button>
         </div>
-
-
     </main>
 
-  
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <span class="lightbox-close" id="close-lightbox">✕</span>
+            <img id="lightbox-image" src="./images/image-product-1.jpg" alt="">
+            <div class="lightbox-thumbnails" id="lightbox-thumbnails"></div>
+        </div>
+    </div>
 
-  
+    <!-- CART MODAL -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <span>Your Cart</span>
+                <span id="close-cart">✕</span>
+            </div>
+            <div class="cart-body" id="cart-body"></div>
+            <div class="cart-total" id="cart-total">
+                <span>Total</span>
+                <span id="total-price">$0.00</span>
+            </div>
+        </div>
+    </div>
 
-  
-
+    <script src="./script.js"></script>
 </body>
 </html>
